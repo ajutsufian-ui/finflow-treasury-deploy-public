@@ -1,1 +1,22 @@
-{"name":"fintech-treasury-app","version":"0.1.0","private":false,"description":"Sandbox-first treasury API. Payout execution is disabled.","engines":{"node":">=22"},"scripts":{"build":"tsc -p tsconfig.json","start":"node dist/server.js"},"dependencies":{"dotenv":"^16.4.7","express":"^4.21.2","helmet":"^8.0.0","zod":"^3.24.2"},"devDependencies":{"@types/express":"^5.0.0","@types/node":"^22.13.4","typescript":"^5.7.3"}}
+{
+  "name": "fintech-treasury-app",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Sandbox-first treasury API. Payout execution is disabled.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "zod": "^3.24.2",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.13.4",
+    "typescript": "^5.7.3"
+  }
+}
